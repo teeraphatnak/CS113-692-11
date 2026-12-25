@@ -25,8 +25,8 @@ int main()
 }
 
 void printline(int n){
-    for (int = 0; i < n; i++){
-        print("-");
+    for (int i = 0; i < n; i++){
+        printf("-");
     }
-    printf("\n")
+    printf("\n");
 }
